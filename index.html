@@ -1,0 +1,301 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Salón de Detectives · Little Zuru</title>
+<meta name="description" content="Los 3 primeros que resuelven cada misterio de Little Zuru salen aquí y en el próximo video.">
+<link rel="icon" href="logo.webp">
+<meta property="og:type" content="website"><meta property="og:url" content="https://littlezuru.github.io/"><meta property="og:title" content="Salón de Detectives · ¿Quién se comió la pierna del pavo?"><meta property="og:description" content="Mira el misterio de Little Zuru, elige al culpable y sal en el próximo video."><meta property="og:image" content="https://littlezuru.github.io/og.jpg?v=UcgusBOdfPo"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>:root{--azul:#1e568c;--azul2:#113a65;--nar:#b4500a;--txt:#1d2733;--gris:#5b6675;--linea:#e3e8f0;--fondo:#f5f7fb;--rojo:#c8382c;--verde:#147a40;--oro:#e8b400;--A:#1e568c;--B:#b4500a;--C:#147a40}
+@font-face{font-family:Nunito;src:url(fuentes/nunito.woff2) format("woff2");font-weight:600 900;font-display:swap}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;overflow-x:hidden;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--txt)}
+a{color:var(--azul);font-weight:700;text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3,.tab,.btn,.btn2,.op span,.n,.pts b,.stat b{font-family:Nunito,system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:10px;max-width:640px;margin:0 auto;padding:10px 16px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--txt);min-width:0;flex:1}.marca:hover{text-decoration:none}
+.marca img{width:34px;height:34px;border-radius:50%;flex:none}
+.marca h1{margin:0;font-size:19px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vis{margin:0;flex:none;display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:#fdecec;color:#8a1c1c;font-size:12.5px;font-weight:800}
+.vis::before{content:"";width:7px;height:7px;border-radius:50%;background:#d62828;animation:lat 1.6s infinite}
+@keyframes lat{0%{box-shadow:0 0 0 0 #d6282866}70%{box-shadow:0 0 0 6px #d6282800}100%{box-shadow:0 0 0 0 #d6282800}}
+@media (prefers-reduced-motion:reduce){.vis::before{animation:none}}
+.ayu{flex:none;width:36px;height:36px;border-radius:50%;border:2px solid var(--linea);background:#fff;color:var(--txt);font:900 17px Nunito,system-ui;cursor:pointer}.ayu:hover{border-color:var(--azul);color:var(--azul)}
+.tabs{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--linea)}
+.tabs div{display:flex;max-width:640px;margin:0 auto}
+.tab{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;padding:0 6px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;color:var(--gris);font-size:15.5px;font-weight:800;cursor:pointer}
+.tab svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tab[aria-selected=true]{color:var(--azul);border-bottom-color:var(--azul)}
+.cnt{font:800 11px system-ui;background:#eef1f6;color:var(--gris);border-radius:999px;padding:1px 7px}
+main{max-width:640px;margin:0 auto;padding:16px 16px 4px}
+.card{background:#fff;border:1px solid var(--linea);border-radius:18px;box-shadow:0 1px 2px #1018280d}
+.juego,.sola{padding:16px}
+.cab{display:flex;gap:14px;align-items:center}
+.video{position:relative;flex:none;width:92px;height:150px;border-radius:12px;overflow:hidden;background:#000}
+.video img{width:100%;height:100%;object-fit:cover}
+.video span{position:absolute;inset:auto 0 0 0;padding:18px 0 6px;text-align:center;color:#fff;font:800 12px system-ui;background:linear-gradient(#0000,#000c)}
+.kick{margin:0;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--nar)}
+.cab h2{margin:2px 0 6px;font-size:22px;line-height:1.15;font-weight:900}
+.nota{font-size:13.5px;color:var(--gris)}.cab .nota{margin:0}
+.paso{display:flex;align-items:center;gap:9px;margin:20px 0 9px;padding:0;font:800 16px Nunito,system-ui;color:var(--txt)}
+.paso i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--azul);color:#fff;font:900 14px/26px Nunito,system-ui;text-align:center;font-style:normal}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.ops{display:grid;gap:9px}
+.op{position:relative;display:flex;align-items:center;gap:12px;min-height:58px;padding:8px 14px;border:2px solid var(--linea);border-radius:14px;background:#fff;cursor:pointer;transition:border-color .12s,background .12s,transform .08s}
+.op:hover{border-color:#c5cfdc}.op:active{transform:scale(.99)}
+.op input{position:absolute;opacity:0;width:1px;height:1px}
+.op b{flex:none;width:34px;height:34px;border-radius:50%;color:#fff;font:900 16px/34px Nunito,system-ui;text-align:center}
+.op span{flex:1;font-size:19px;font-weight:800;color:var(--txt)}
+.op::after{content:"";flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #c5cfdc}
+.oA{--k:var(--A);--k2:#eaf1f9}.oB{--k:var(--B);--k2:#fcf0e7}.oC{--k:var(--C);--k2:#e8f5ed}.op b{background:var(--k)}
+.op b.cara{width:44px;height:44px;background:#fff;box-shadow:0 0 0 2px var(--k);overflow:hidden}.op b.cara img{display:block;width:100%;height:100%;object-fit:cover}
+.op:has(input:checked){border-color:var(--k);background:var(--k2)}
+.op:has(input:checked)::after{border-color:var(--k);background:var(--k) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.op:has(input:focus-visible){outline:3px solid var(--oro);outline-offset:2px}
+#apodo,#porque{display:block;width:100%;font:600 17px system-ui;padding:13px 14px;border:2px solid var(--linea);border-radius:14px;background:#fff;color:var(--txt)}
+#porque{font-weight:500;line-height:1.4;resize:vertical;min-height:88px}
+#apodo:focus,#porque:focus{outline:none;border-color:var(--azul);box-shadow:0 0 0 4px #1e568c22}
+.aviso{display:block;margin-top:5px;color:var(--gris);font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--nar);color:#fff;padding:13px 22px;border:0;border-radius:14px;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 3px 0 #7a3606}
+.btn:hover{text-decoration:none;filter:brightness(1.06)}
+.btn2{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:var(--azul);padding:11px 20px;border:2px solid var(--linea);border-radius:14px;font-size:16px;font-weight:900;cursor:pointer}
+.btn2:hover{border-color:var(--azul);text-decoration:none}.chico{padding:5px 14px;font-size:14px;border-radius:10px}
+.env{display:flex;width:100%;margin-top:20px;font-size:18px;min-height:56px}
+.env:disabled{background:#e6eaf0;color:#56616e;box-shadow:none;cursor:default}
+.regla{margin:12px 0 0;text-align:center;font-size:13px;color:var(--gris)}
+.regla button{border:0;background:none;color:var(--azul);font:700 13px system-ui;cursor:pointer;padding:0;text-decoration:underline}
+.msg{margin:10px 0 0;font-weight:700;color:var(--rojo)}.msg:empty{display:none}
+.listo{text-align:center;padding:6px 2px 2px}
+.listo .ok{margin:10px 0 2px;font:900 24px Nunito,system-ui;color:var(--verde);outline:none}
+.listo .ok::before{content:"✓";display:block;width:56px;height:56px;margin:0 auto 8px;border-radius:50%;background:#e3f3e9;font-size:30px;line-height:56px}
+.listo p{margin:6px 0}.tum q{font-style:italic}
+.puesto{margin:14px 0 0!important;padding:12px 14px;border-radius:14px;background:#f2f6fb;font-size:15px}
+.reloj{margin:14px 0 0!important;font-size:14px;color:var(--gris)}.reloj b{display:block;font:900 30px Nunito,system-ui;color:var(--txt);letter-spacing:.02em}
+.listo .btn,.sola .btn,.sola .btn2{width:100%;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stat{padding:10px 6px;text-align:center}.stat b{display:block;font-size:24px;font-weight:900;line-height:1.1}.stat small{display:block;font-size:11.5px;color:var(--gris);line-height:1.25}
+.podio{display:flex;align-items:flex-end;justify-content:center;gap:8px;padding:18px 12px 0;overflow:hidden}
+.pod{flex:1;min-width:0;max-width:170px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.pod b{font-size:12px;line-height:1.2;max-width:100%;overflow-wrap:anywhere}.pod b a{display:inline}.pod small{color:var(--gris);font-size:12px}
+.pod .av{width:50px;height:50px;font-size:19px;margin-bottom:4px}.p1 .av{width:64px;height:64px;box-shadow:0 0 0 3px #fff,0 0 0 6px var(--oro)}
+.base{width:100%;margin-top:6px;border-radius:10px 10px 0 0;font:900 22px Nunito,system-ui;display:flex;align-items:center;justify-content:center;color:#3b3220}
+.p1 .base{height:58px;background:linear-gradient(#f6d25c,var(--oro))}.p2 .base{height:42px;background:linear-gradient(#e6ebf0,#c3ccd6)}.p3 .base{height:32px;background:linear-gradient(#ecc29b,#dba16c)}
+.libre{opacity:.5}
+details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}
+.mas{margin-top:10px}
+.mas>summary{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:8px 16px;border-radius:14px;background:#fff;border:1px solid var(--linea);font:800 15.5px Nunito,system-ui;color:var(--azul)}
+.mas>summary:hover{border-color:#c5cfdc}
+.mas>summary::after,.ver>summary::after{content:"";flex:none;width:7px;height:7px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.mas[open]>summary::after,.ver[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.mas[open]>summary{margin-bottom:10px}
+.lista{list-style:none;padding:4px 0;margin:0}
+.lista li{display:flex;align-items:center;gap:10px;padding:8px 14px}.lista li+li{border-top:1px solid #eef1f5}
+.n{width:24px;font-size:15px;font-weight:900;color:var(--gris);text-align:right;flex:none}
+.av{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none;background:#dde3ea}
+.ini{display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;background:var(--azul);font-size:14px}
+.nom{flex:1;min-width:0}.nom a,.wn{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:800}
+.wn .web{display:inline;font-weight:700;color:var(--gris);font-size:11px}
+.chips{display:flex;gap:4px;flex-wrap:wrap;margin-top:2px}.chip{font-size:11px;font-weight:700;padding:0 7px;border-radius:9px;background:#e9f0f8;color:var(--azul2)}
+.fuego{background:#fde8d9;color:#8a3a05}.lupa{background:#f1e8fd;color:#4b2a86}
+.pts{flex:none;text-align:right;color:var(--gris);font-size:11px;line-height:1.1;min-width:46px}.pts b{display:block;color:var(--txt);font-size:20px;font-weight:900}
+.h3{margin:22px 2px 10px;font-size:18px;font-weight:900}
+.niveles{list-style:none;margin:0;padding:4px 0}
+.niveles li{display:flex;align-items:center;gap:12px;padding:10px 14px}.niveles li+li{border-top:1px solid #eef1f5}
+.nn{flex:none;width:38px;height:38px;border-radius:12px;background:#eef3fa;color:var(--azul);font:900 17px/38px Nunito,system-ui;text-align:center}
+.niveles div{flex:1;min-width:0;font-size:13.5px;color:var(--gris);line-height:1.3}.niveles div b{display:block;color:var(--txt);font-size:15px}
+.ani{display:flex;gap:2px;margin-top:4px}.ani img{background:#fbf6ea;border-radius:50%}
+.mis{display:flex;gap:12px;padding:12px;margin-bottom:10px}
+.mis.vivo{border-color:#f0c8a6;background:#fffaf5}
+.mini{position:relative;flex:none;width:64px;height:100px;border-radius:10px;overflow:hidden;background:#000}
+.mini img{width:100%;height:100%;object-fit:cover}
+.mini span{position:absolute;right:4px;bottom:4px;background:#000b;color:#fff;border-radius:50%;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:9px}
+.cuerpo{flex:1;min-width:0}
+.f1{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.dato{font-size:12.5px;color:var(--gris)}
+.est{flex:none;font-size:11.5px;font-weight:800;padding:1px 8px;border-radius:999px;background:#eef1f4;color:var(--gris)}
+.est.cayo{background:#fde9e7;color:#9e2a20}.est.bien{background:#e3f3e9;color:var(--verde)}.est.jugando{background:#fde8d9;color:#8a3a05}
+.mis h3{margin:3px 0 6px;font-size:17px;line-height:1.2;font-weight:800;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.res{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;line-height:1.3;color:var(--gris)}.res b{color:var(--txt)}
+.res>span:last-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pila{display:flex;flex:none;padding-left:8px}.pila .av{width:26px;height:26px;margin-left:-8px;border:2px solid #fff;font-size:11px}
+.acc{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;flex-wrap:wrap}
+.ver>summary{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;color:var(--azul);min-height:34px}
+.ver{min-width:0;max-width:100%}.ver[open]{flex-basis:100%;width:100%;order:2}.puestos .nom{overflow:hidden}
+.puestos{list-style:none;padding:0;margin:2px 0 0}.puestos li{display:flex;gap:8px;align-items:flex-start;padding:5px 0}
+.puestos .av{width:28px;height:28px;font-size:12px}
+.med{flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;font:800 12px/22px system-ui;text-align:center;color:#fff}.m1{background:var(--oro);color:var(--txt)}.m2{background:#9aa7b4;color:var(--txt)}.m3{background:#c07a3c}
+.puestos q{display:block;font-size:13px;color:var(--gris);font-weight:400}
+.puestos .mp{margin-top:4px;padding:8px 10px;border-radius:10px;background:#f4eefc;font-size:13px}.puestos .mp q{display:inline;font-style:italic}
+.cor{border:1px solid #f3cdd2;background:#fff;color:#b3122e;border-radius:999px;padding:4px 12px;font:800 14px system-ui;cursor:pointer;min-height:34px}.cor.si{background:#b3122e;border-color:#b3122e;color:#fff}
+.mas .mis:last-child{margin-bottom:0}
+dialog{width:min(560px,calc(100% - 24px));max-height:calc(100% - 40px);border:0;border-radius:20px;padding:0;color:var(--txt);box-shadow:0 20px 60px #0004}
+dialog::backdrop{background:#0f172a80}
+.dcab{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:#fff;border-bottom:1px solid var(--linea)}
+.dcab h2{margin:0;font-size:20px;font-weight:900}.cerrar{width:36px;height:36px;border-radius:50%;border:0;background:#eef1f6;font:900 16px system-ui;cursor:pointer;color:var(--txt)}
+.dcuerpo{padding:4px 18px 18px;font-size:15px}.dcuerpo h3{margin:18px 0 6px;font-size:16px;font-weight:900}.dcuerpo p{margin:6px 0}
+.pasos{list-style:none;padding:0;margin:10px 0;counter-reset:p}.pasos li{position:relative;padding:3px 0 9px 38px;counter-increment:p}
+.pasos li::before{content:counter(p);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--azul);color:#fff;font:900 14px/26px Nunito,system-ui;text-align:center}
+.ojo{padding:10px 12px;border-radius:12px;background:#fff6e5;font-size:14px}
+.bases ol{padding-left:22px;margin:4px 0}.bases li{margin:5px 0}
+footer{max-width:640px;margin:0 auto;text-align:center;font-size:12.5px;color:var(--gris);padding:14px 16px 30px}
+@media (max-width:370px){.marca h1{font-size:17px}.vis{display:none}.cab h2{font-size:20px}.tab{font-size:14px;gap:5px}}
+@media (min-width:700px){main{padding-top:22px}.cab h2{font-size:26px}.video{width:104px;height:170px}}
+.enlace{border:0;background:none;color:var(--azul);font:700 13px system-ui;text-decoration:underline;cursor:pointer;padding:0}
+.plata{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#fff8e1;border:2px solid #e8b400}.ptit{margin:0 0 8px;font-weight:800}.montos{list-style:none;padding:0;margin:0 0 6px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.montos li{border-radius:10px;padding:8px 4px;text-align:center;background:#fff}.montos span{display:block;font-size:13px;font-weight:700;color:var(--txt)}.montos b{font-size:22px;color:var(--txt)}.montos .m1{background:#e8b400}.montos .m2{background:#dfe4ea}.montos .m3{background:#f1d6bd}</style></head><body>
+<header class="top"><a class="marca" href="https://www.youtube.com/@littlezuru" target="_blank" rel="noopener" title="Canal Little Zuru en YouTube"><img src="logo.webp" alt="" width="34" height="34"><h1>Salón de Detectives</h1></a><p class="vis" hidden></p><button class="ayu" type="button" data-ayuda aria-label="Cómo jugar" title="Cómo jugar">?</button></header>
+<nav class="tabs" aria-label="Secciones"><div role="tablist">
+<button class="tab" type="button" role="tab" data-p="jugar" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5.5 5.5"/></svg>Jugar</button>
+<button class="tab" type="button" role="tab" data-p="ranking" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>Ranking</button>
+<button class="tab" type="button" role="tab" data-p="misterios" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Misterios<span class="cnt">9</span></button>
+</div></nav>
+<main>
+<section id="jugar" class="panel" aria-label="Jugar"><section id="responder" class="card juego" data-v="UcgusBOdfPo" aria-labelledby="rtit">
+<div class="cab"><a class="video" href="https://www.youtube.com/shorts/UcgusBOdfPo" target="_blank" rel="noopener" aria-label="Ver el misterio en YouTube">
+<img src="https://i.ytimg.com/vi/UcgusBOdfPo/hqdefault.jpg" alt="" width="92" height="150"><span>▶ Ver video</span></a>
+<div><p class="kick">Misterio del miércoles 9 de diciembre</p><h2 id="rtit">¿Quién se comió la pierna del pavo?</h2>
+<p class="nota">Mira el video hasta el final y responde aquí. Los 3 primeros que aciertan salen en el próximo video.</p></div></div>
+<form id="fr" novalidate>
+<fieldset><legend class="paso"><i>1</i>¿Quién fue?</legend><div class="ops"><label class="op oA"><input type="radio" name="letra" value="A" required><b class="cara"><img src="caras/UcgusBOdfPo-A.webp" alt="" width="44" height="44"></b><span>Teófilo</span></label><label class="op oB"><input type="radio" name="letra" value="B" required><b class="cara"><img src="caras/UcgusBOdfPo-B.webp" alt="" width="44" height="44"></b><span>Brígida</span></label><label class="op oC"><input type="radio" name="letra" value="C" required><b class="cara"><img src="caras/UcgusBOdfPo-C.webp" alt="" width="44" height="44"></b><span>Ulises</span></label></div></fieldset><label class="paso" for="porque"><i>2</i>¿Qué pista te lo dijo?</label><textarea id="porque" name="porque" rows="3" maxlength="280" placeholder="Ej.: El loro tenía una galleta y solo Eufrasia llevó galletas." aria-describedby="avporque"></textarea><small id="avporque" class="aviso">Algo que se ve o se oye en el video. Mínimo 15 letras · <span class="cuenta">0</span>/280</small>
+<label class="paso" for="apodo"><i>3</i>Tu apodo de detective</label>
+<input id="apodo" name="apodo" maxlength="20" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ej.: Lupita7" aria-describedby="avapodo">
+<small id="avapodo" class="aviso">No pongas tu nombre real. De 2 a 20 letras o números, sin espacios ni @.</small>
+<button class="btn env" type="submit" disabled>Elige al culpable</button>
+<p class="msg" role="status" aria-live="polite"></p>
+<p class="regla">Vale solo tu primera respuesta. <button type="button" data-ayuda>¿Cómo se gana?</button></p>
+</form>
+<div class="listo" hidden><p class="ok" tabindex="-1">¡Respuesta guardada, <b class="ap"></b>!</p>
+<p class="nota">Elegiste a <b class="tu"></b>. Ya no se puede cambiar.</p><p class="nota tum" hidden>Tu pista: <q></q></p>
+<p class="puesto" hidden></p>
+<p class="reloj" hidden>Próximo misterio en<b>--:--:--</b></p>
+<p class="nota">La respuesta se revela en el próximo video.</p>
+<button class="btn compartir" type="button" data-t="🕵️ Ya di mi respuesta al misterio «¿Quién se comió la pierna del pavo?» de Little Zuru. ¿Tú sabes quién fue?">Reta a un amigo</button></div>
+</section></section>
+<section id="ranking" class="panel" aria-label="Ranking">
+<div class="stats"><div class="card stat"><b>35</b><small>detectives en el ranking</small></div><div class="card stat"><b>9</b><small>misterios</small></div><div class="card stat"><b>68 %</b><small>cayó en la pista falsa</small></div></div>
+<div class="card podio"><div class="pod p2"><span class="av ini">P</span><b><a href="https://www.youtube.com/channel/UCSuPWCc0EA4KLqSImq1Xs4A" target="_blank" rel="noopener">@Pool<wbr>Gomez-<wbr>s6c</a></b><small>2 aciertos</small><div class="base">2</div></div><div class="pod p1"><img class="av" src="fotos/UC2QM1xpf0dTSwV3L7MwcSXQ.webp" alt="" loading="lazy"><b><a href="https://www.youtube.com/channel/UC2QM1xpf0dTSwV3L7MwcSXQ" target="_blank" rel="noopener">@videosramdomxdu</a></b><small>2 aciertos</small><div class="base">1</div></div><div class="pod p3"><img class="av" src="fotos/UCh0BAJLWoQG153LQQ2qPMhg.webp" alt="" loading="lazy"><b><a href="https://www.youtube.com/channel/UCh0BAJLWoQG153LQQ2qPMhg" target="_blank" rel="noopener">@Martha<wbr>Barcelo-<wbr>q6m</a></b><small>1 acierto</small><div class="base">3</div></div></div><details class="mas"><summary>Ver los otros 32 detectives</summary><ol class="lista card" start="4"><li><span class="n">4</span><img class="av" src="fotos/UCDR-ftto9hQEybwJlKf8mTQ.webp" alt="" loading="lazy"><span class="nom"><a href="https://www.youtube.com/channel/UCDR-ftto9hQEybwJlKf8mTQ" target="_blank" rel="noopener">@FabrizioFuilco</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">5</span><span class="av ini">P</span><span class="nom"><a href="https://www.youtube.com/channel/UCNaXl_Hh8PzgY9ZlLdjqTUg" target="_blank" rel="noopener">@PatrickTecsiAjalla</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span><span class="chip lupa">Mejor pista ×1</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">6</span><span class="av ini">M</span><span class="nom"><a href="https://www.youtube.com/channel/UCYSKaF_peoSdxgz8Scd8Wsw" target="_blank" rel="noopener">@Mellamolili</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span><span class="chip lupa">Mejor pista ×1</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">7</span><span class="av ini">N</span><span class="nom"><a href="https://www.youtube.com/channel/UCZttrefn6bPQyf7DaypO32Q" target="_blank" rel="noopener">@nancylopezhuaman5268</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">8</span><img class="av" src="fotos/UCWAvvTnzHk6T0UTBHDc_18A.webp" alt="" loading="lazy"><span class="nom"><a href="https://www.youtube.com/channel/UCWAvvTnzHk6T0UTBHDc_18A" target="_blank" rel="noopener">@EliasZavala-c2o</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">9</span><span class="av ini">Y</span><span class="nom"><a href="https://www.youtube.com/channel/UCQxlZlR-8hqG-DTYOVyRlyg" target="_blank" rel="noopener">@yamilemariamoron925</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">10</span><span class="av ini">A</span><span class="nom"><a href="https://www.youtube.com/channel/UCaXF9bRJWcDBSIMwy8BSXbw" target="_blank" rel="noopener">@anabelquispe7879</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">11</span><span class="av ini">R</span><span class="nom"><a href="https://www.youtube.com/channel/UCF5KxjRjJjikFmniaTQfZ4Q" target="_blank" rel="noopener">@rebecatarrillotorres</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">12</span><span class="av ini">F</span><span class="nom"><a href="https://www.youtube.com/channel/UCav03hV1UouyRDiwclS3_2A" target="_blank" rel="noopener">@FernandoMartínezGarcia-i8f</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">13</span><span class="av ini">H</span><span class="nom"><a href="https://www.youtube.com/channel/UCS5B25xfuqFaY23-j4UaszA" target="_blank" rel="noopener">@HugoSkasePG13</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">14</span><span class="av ini">S</span><span class="nom"><a href="https://www.youtube.com/channel/UCE1vxN7EdmDt_uAII-VVraw" target="_blank" rel="noopener">@SofiaGuajardo-v3y</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">15</span><span class="av ini">M</span><span class="nom"><a href="https://www.youtube.com/channel/UC38qS0522aI_Pma4cR0cCIg" target="_blank" rel="noopener">@MilanLeon-d1b</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">16</span><span class="av ini">F</span><span class="nom"><a href="https://www.youtube.com/channel/UCE2pJm21rRe4BHyCvvXYQ-w" target="_blank" rel="noopener">@FACF85</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">17</span><span class="av ini">Y</span><span class="nom"><a href="https://www.youtube.com/channel/UCTUETPu2VV08nT3VM4CxvgQ" target="_blank" rel="noopener">@YaretziAp</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">18</span><span class="av ini">C</span><span class="nom"><a href="https://www.youtube.com/channel/UCJcvattTKrehT1pVRGGPSqw" target="_blank" rel="noopener">@CarolanneAhumadaMonroy</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">19</span><span class="av ini">A</span><span class="nom"><a href="https://www.youtube.com/channel/UCsuj9FDTzE-ILh3cwoiQQ9A" target="_blank" rel="noopener">@adj788</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">20</span><span class="av ini">C</span><span class="nom"><a href="https://www.youtube.com/channel/UC-0U4_GkcuKLKZ-DDQTdv5A" target="_blank" rel="noopener">@catherinealisonhernandezti2522</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">21</span><span class="av ini">T</span><span class="nom"><a href="https://www.youtube.com/channel/UCj9sZcuVW3pAVu8ok8vKVDw" target="_blank" rel="noopener">@Tania-b2d4m</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">22</span><span class="av ini">A</span><span class="nom"><a href="https://www.youtube.com/channel/UCOa-1HlqxB7MtHIGuSUzETg" target="_blank" rel="noopener">@AilenysTorres-s6l</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">23</span><span class="av ini">Y</span><span class="nom"><a href="https://www.youtube.com/channel/UCk164ZWFF10M0lIdZItKdVw" target="_blank" rel="noopener">@YuletxisRondon</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">24</span><span class="av ini">C</span><span class="nom"><a href="https://www.youtube.com/channel/UCl8V-FREDGS4JmIM0P_WVjQ" target="_blank" rel="noopener">@Christofer-u6z</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">25</span><span class="av ini">A</span><span class="nom"><a href="https://www.youtube.com/channel/UCKTBnbISb9ACseWpiN-NPuQ" target="_blank" rel="noopener">@anne21-m2w</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">26</span><span class="av ini">R</span><span class="nom"><a href="https://www.youtube.com/channel/UC3qAzruG1xreA2ckYVaIleQ" target="_blank" rel="noopener">@roblusmisg</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">27</span><span class="av ini">H</span><span class="nom"><a href="https://www.youtube.com/channel/UCvj91G4ofecvw2lnFPfNVsg" target="_blank" rel="noopener">@Hansel_vivas18</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">28</span><span class="av ini">J</span><span class="nom"><a href="https://www.youtube.com/channel/UC5Z1f5z2oSKfVkI1cCuWWNQ" target="_blank" rel="noopener">@jhonrivera2886</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">29</span><span class="av ini">A</span><span class="nom"><a href="https://www.youtube.com/channel/UCnSiWmdzxYREh9LbU0psxuA" target="_blank" rel="noopener">@Andrea-jp3cp</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">30</span><span class="av ini">Y</span><span class="nom"><a href="https://www.youtube.com/channel/UCCP47XWwTr6Ap8D6x7eUGQQ" target="_blank" rel="noopener">@Yariel-o9g</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">31</span><span class="av ini">Y</span><span class="nom"><a href="https://www.youtube.com/channel/UCPsF9IgL5aJdry5wMmMaE6g" target="_blank" rel="noopener">@yersonv3143</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">32</span><span class="av ini">T</span><span class="nom"><a href="https://www.youtube.com/channel/UCI0SrH00mO6ONqywNgJxJCw" target="_blank" rel="noopener">@Tobiassalvo</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span><span class="chip lupa">Mejor pista ×1</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">33</span><span class="av ini">N</span><span class="nom"><a href="https://www.youtube.com/channel/UCpQQ3DUTuk9sPgwJ0qWCK4w" target="_blank" rel="noopener">@NataliaAquije</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">34</span><span class="av ini">F</span><span class="nom"><a href="https://www.youtube.com/channel/UC0lMywsNWj0Gu6Km6mcrEgg" target="_blank" rel="noopener">@FidelAguilar-j6m</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li><li><span class="n">35</span><span class="av ini">V</span><span class="nom"><a href="https://www.youtube.com/channel/UCoHAcpYgfbIQWNVzIT10vHg" target="_blank" rel="noopener">@VeronicaSavoini</a><span class="chips"><span class="chip" title="Faltan 2 para Aprendiz de Lupa">Novato</span></span></span><span class="pts"><b>1</b>acierto</span></li></ol></details>
+<h3 class="h3">Premios por aciertos</h3><ol class="niveles card"><li><span class="nn">3</span><div><b>Aprendiz de Lupa</b>tu insignia en el ranking</div></li><li><span class="nn">6</span><div><b>Rastreador</b>un saludo con tu nombre al inicio de un video</div></li><li><span class="nn">10</span><div><b>Detective</b>eliges un animal o personaje FIJO en los videos del mes<span class="ani"><img src="animales/cuy.webp" alt="Cuy" title="Cuy" width="28" height="28" loading="lazy"><img src="animales/perro.webp" alt="Perro" title="Perro" width="28" height="28" loading="lazy"><img src="animales/gato.webp" alt="Gato" title="Gato" width="28" height="28" loading="lazy"><img src="animales/loro.webp" alt="Loro" title="Loro" width="28" height="28" loading="lazy"><img src="animales/llama.webp" alt="Llama" title="Llama" width="28" height="28" loading="lazy"></span></div></li><li><span class="nn">20</span><div><b>Inspector</b>tu monigote con sombrero sale de extra en un video</div></li><li><span class="nn">35</span><div><b>Comisario</b>tu nombre en los créditos y un acertijo tuyo en video</div></li><li><span class="nn">60</span><div><b>Gran Maestro Detective</b>un monigote tuyo fijo durante un mes</div></li></ol>
+<p class="nota">Cada misterio que resuelves bien suma 1. Los premios del video se entregan una vez al mes, por orden de llegada.</p>
+</section>
+<section id="misterios" class="panel" aria-label="Misterios"><article class="card mis vivo">
+  <a class="mini" href="https://www.youtube.com/shorts/UcgusBOdfPo" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/UcgusBOdfPo/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">09-12 · 14 respondieron</span><span class="est jugando">En juego</span></div>
+    <h3>¿Quién se comió la pierna del pavo?</h3><p class="res">La respuesta se revela con el próximo video.</p>
+    <div class="acc"><a class="btn2 chico" href="#jugar">Responder</a><button class="cor" data-v="UcgusBOdfPo" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/1xiOYBWl6Zc" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/1xiOYBWl6Zc/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">08-12 · 15 respondieron</span><span class="est cayo">60 % cayó</span></div>
+    <h3>¿Quién abrió el regalo de papá?</h3><p class="res"><span class="pila"><span class="av ini">N</span><span class="av ini">A</span><span class="av ini">C</span></span><span><b>nancylopezhuaman5268, adj788 y catherinealisonhernandezti2522</b> acertaron primero · 3 más también</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><span class="av ini">N</span><span class="nom"><a href="https://www.youtube.com/channel/UCZttrefn6bPQyf7DaypO32Q" target="_blank" rel="noopener">@nancylopezhuaman5268</a><q>fue ulises</q></span></li><li><span class="med m2">2</span><span class="av ini">A</span><span class="nom"><a href="https://www.youtube.com/channel/UCsuj9FDTzE-ILh3cwoiQQ9A" target="_blank" rel="noopener">@adj788</a><q>Ulises</q></span></li><li><span class="med m3">3</span><span class="av ini">C</span><span class="nom"><a href="https://www.youtube.com/channel/UC-0U4_GkcuKLKZ-DDQTdv5A" target="_blank" rel="noopener">@catherinealisonhernandezti2522</a><q>Ulises</q></span></li></ol></details><button class="cor" data-v="1xiOYBWl6Zc" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/xStfB2ewAW4" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/xStfB2ewAW4/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">05-12 · 25 respondieron</span><span class="est cayo">76 % cayó</span></div>
+    <h3>¿Quién cambió la estrella del árbol por una lata?</h3><p class="res"><span class="pila"><span class="av ini">P</span><span class="av ini">Y</span><span class="av ini">C</span></span><span><b>PoolGomez-s6c, YaretziAp y CarolanneAhumadaMonroy</b> acertaron primero · 3 más también</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><span class="av ini">P</span><span class="nom"><a href="https://www.youtube.com/channel/UCSuPWCc0EA4KLqSImq1Xs4A" target="_blank" rel="noopener">@PoolGomez-s6c</a><q>BriGida</q></span></li><li><span class="med m2">2</span><span class="av ini">Y</span><span class="nom"><a href="https://www.youtube.com/channel/UCTUETPu2VV08nT3VM4CxvgQ" target="_blank" rel="noopener">@YaretziAp</a><q>Brígida</q></span></li><li><span class="med m3">3</span><span class="av ini">C</span><span class="nom"><a href="https://www.youtube.com/channel/UCJcvattTKrehT1pVRGGPSqw" target="_blank" rel="noopener">@CarolanneAhumadaMonroy</a><q>Brígida la tenía al lado del cel</q></span></li><li class="mp"><span><b>Mejor pista:</b> Tobiassalvo <q>Fue brígida porque agarró una lata</q></span></li></ol></details><button class="cor" data-v="xStfB2ewAW4" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/2h4MylJ8Vus" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/2h4MylJ8Vus/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">04-12 · 17 respondieron</span><span class="est cayo">65 % cayó</span></div>
+    <h3>¿Quién escondió la chancla de mamá?</h3><p class="res"><span class="pila"><span class="av ini">M</span><span class="av ini">M</span><span class="av ini">F</span></span><span><b>Mellamolili, MilanLeon-d1b y FACF85</b> acertaron primero · 3 más también</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><span class="av ini">M</span><span class="nom"><a href="https://www.youtube.com/channel/UCYSKaF_peoSdxgz8Scd8Wsw" target="_blank" rel="noopener">@Mellamolili</a><q>Brígida por qué hay un libro de matemáticas</q></span></li><li><span class="med m2">2</span><span class="av ini">M</span><span class="nom"><a href="https://www.youtube.com/channel/UC38qS0522aI_Pma4cR0cCIg" target="_blank" rel="noopener">@MilanLeon-d1b</a><q>Brígida obvio</q></span></li><li><span class="med m3">3</span><span class="av ini">F</span><span class="nom"><a href="https://www.youtube.com/channel/UCE2pJm21rRe4BHyCvvXYQ-w" target="_blank" rel="noopener">@FACF85</a><q>Es brigida se veía la chancla</q></span></li><li class="mp"><span><b>Mejor pista:</b> Mellamolili <q>Brígida por qué hay un libro de matemáticas</q></span></li></ol></details><button class="cor" data-v="2h4MylJ8Vus" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><details class="mas"><summary>Ver misterios anteriores (5)</summary><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/JfojVADqpKg" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/JfojVADqpKg/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">04-12 · 8 respondieron</span><span class="est cayo">75 % cayó</span></div>
+    <h3>¿Quién se robó la plata de la junta?</h3><p class="res"><span class="pila"><span class="av ini">P</span><span class="av ini">S</span></span><span><b>PatrickTecsiAjalla y SofiaGuajardo-v3y</b> acertaron primero</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><span class="av ini">P</span><span class="nom"><a href="https://www.youtube.com/channel/UCNaXl_Hh8PzgY9ZlLdjqTUg" target="_blank" rel="noopener">@PatrickTecsiAjalla</a><q>Eufrasia por qué el loro tiene una galleta    y solo la vecina eufrasia avía llevado galletas para que el loro no aga ruido</q></span></li><li><span class="med m2">2</span><span class="av ini">S</span><span class="nom"><a href="https://www.youtube.com/channel/UCE1vxN7EdmDt_uAII-VVraw" target="_blank" rel="noopener">@SofiaGuajardo-v3y</a><q>Eufrasia</q></span></li><li class="mp"><span><b>Mejor pista:</b> PatrickTecsiAjalla <q>Eufrasia por qué el loro tiene una galleta    y solo la vecina eufrasia avía llevado galletas para que el loro no aga ruido</q></span></li></ol></details><button class="cor" data-v="JfojVADqpKg" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/21gCGLwMVaQ" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/21gCGLwMVaQ/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">04-12 · 33 respondieron</span><span class="est cayo">82 % cayó</span></div>
+    <h3>¿Quién se comió los chicharrones del tío?</h3><p class="res"><span class="pila"><img class="av" src="fotos/UC2QM1xpf0dTSwV3L7MwcSXQ.webp" alt="" loading="lazy"><span class="av ini">F</span><span class="av ini">H</span></span><span><b>videosramdomxdu, FernandoMartínezGarcia-i8f y HugoSkasePG13</b> acertaron primero · 3 más también</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><img class="av" src="fotos/UC2QM1xpf0dTSwV3L7MwcSXQ.webp" alt="" loading="lazy"><span class="nom"><a href="https://www.youtube.com/channel/UC2QM1xpf0dTSwV3L7MwcSXQ" target="_blank" rel="noopener">@videosramdomxdu</a><q>Wilfredo</q></span></li><li><span class="med m2">2</span><span class="av ini">F</span><span class="nom"><a href="https://www.youtube.com/channel/UCav03hV1UouyRDiwclS3_2A" target="_blank" rel="noopener">@FernandoMartínezGarcia-i8f</a><q>Wilfredo</q></span></li><li><span class="med m3">3</span><span class="av ini">H</span><span class="nom"><a href="https://www.youtube.com/channel/UCS5B25xfuqFaY23-j4UaszA" target="_blank" rel="noopener">@HugoSkasePG13</a><q>Wilfredo</q></span></li></ol></details><button class="cor" data-v="21gCGLwMVaQ" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/M9J5MPYyxh4" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/M9J5MPYyxh4/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">03-12 · 12 respondieron</span><span class="est cayo">50 % cayó</span></div>
+    <h3>¿Quién se comió el panetón por abajo?</h3><p class="res"><span class="pila"><img class="av" src="fotos/UCDR-ftto9hQEybwJlKf8mTQ.webp" alt="" loading="lazy"><span class="av ini">A</span><span class="av ini">R</span></span><span><b>FabrizioFuilco, anabelquispe7879 y rebecatarrillotorres</b> acertaron primero · 3 más también</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><img class="av" src="fotos/UCDR-ftto9hQEybwJlKf8mTQ.webp" alt="" loading="lazy"><span class="nom"><a href="https://www.youtube.com/channel/UCDR-ftto9hQEybwJlKf8mTQ" target="_blank" rel="noopener">@FabrizioFuilco</a><q>Papa</q></span></li><li><span class="med m2">2</span><span class="av ini">A</span><span class="nom"><a href="https://www.youtube.com/channel/UCaXF9bRJWcDBSIMwy8BSXbw" target="_blank" rel="noopener">@anabelquispe7879</a><q>papa</q></span></li><li><span class="med m3">3</span><span class="av ini">R</span><span class="nom"><a href="https://www.youtube.com/channel/UCF5KxjRjJjikFmniaTQfZ4Q" target="_blank" rel="noopener">@rebecatarrillotorres</a><q>Yo elijo la c papá me llamó iker</q></span></li></ol></details><button class="cor" data-v="M9J5MPYyxh4" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/qLeCdu8EuYQ" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/qLeCdu8EuYQ/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">02-12 · 2 respondieron</span><span class="est cayo">50 % cayó</span></div>
+    <h3>¿Quién mandó la foto de mamá al grupo?</h3><p class="res"><span class="pila"><img class="av" src="fotos/UC2QM1xpf0dTSwV3L7MwcSXQ.webp" alt="" loading="lazy"></span><span><b>videosramdomxdu</b> acertó primero</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><img class="av" src="fotos/UC2QM1xpf0dTSwV3L7MwcSXQ.webp" alt="" loading="lazy"><span class="nom"><a href="https://www.youtube.com/channel/UC2QM1xpf0dTSwV3L7MwcSXQ" target="_blank" rel="noopener">@videosramdomxdu</a><q>Papá</q></span></li></ol></details><button class="cor" data-v="qLeCdu8EuYQ" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article><article class="card mis">
+  <a class="mini" href="https://www.youtube.com/shorts/bNUlv9I6Jq4" target="_blank" rel="noopener" aria-label="Ver el video en YouTube">
+    <img src="https://i.ytimg.com/vi/bNUlv9I6Jq4/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">▶</span></a>
+  <div class="cuerpo">
+    <div class="f1"><span class="dato">02-12 · 4 respondieron</span><span class="est bien">Nadie cayó</span></div>
+    <h3>¿Quién se llevó el perfume de mamá?</h3><p class="res"><span class="pila"><img class="av" src="fotos/UCh0BAJLWoQG153LQQ2qPMhg.webp" alt="" loading="lazy"><img class="av" src="fotos/UCWAvvTnzHk6T0UTBHDc_18A.webp" alt="" loading="lazy"><span class="av ini">Y</span></span><span><b>MarthaBarcelo-q6m, EliasZavala-c2o y yamilemariamoron925</b> acertaron primero · 1 más también</span></p>
+    <div class="acc"><details class="ver"><summary>Ver respuestas</summary><ol class="puestos"><li><span class="med m1">1</span><img class="av" src="fotos/UCh0BAJLWoQG153LQQ2qPMhg.webp" alt="" loading="lazy"><span class="nom"><a href="https://www.youtube.com/channel/UCh0BAJLWoQG153LQQ2qPMhg" target="_blank" rel="noopener">@MarthaBarcelo-q6m</a><q>B</q></span></li><li><span class="med m2">2</span><img class="av" src="fotos/UCWAvvTnzHk6T0UTBHDc_18A.webp" alt="" loading="lazy"><span class="nom"><a href="https://www.youtube.com/channel/UCWAvvTnzHk6T0UTBHDc_18A" target="_blank" rel="noopener">@EliasZavala-c2o</a><q>B</q></span></li><li><span class="med m3">3</span><span class="av ini">Y</span><span class="nom"><a href="https://www.youtube.com/channel/UCQxlZlR-8hqG-DTYOVyRlyg" target="_blank" rel="noopener">@yamilemariamoron925</a><q>B</q></span></li></ol></details><button class="cor" data-v="bNUlv9I6Jq4" aria-label="Me gustó este misterio">♥ <span>0</span></button></div>
+  </div></article></details></section>
+</main>
+<footer>¿No quieres salir aquí? Comenta «quítame» en cualquier video y te quitamos.<br>
+Página del canal <a href="https://www.youtube.com/@littlezuru" target="_blank" rel="noopener">@littlezuru</a>. YouTube no patrocina ni organiza este juego. Actualizado 10-12-2026 20:02.</footer>
+<dialog id="ayuda" aria-labelledby="atit"><div class="dcab"><h2 id="atit">Cómo jugar</h2><button class="cerrar" type="button" aria-label="Cerrar">✕</button></div>
+<div class="dcuerpo"><ol class="pasos"><li>Mira el misterio hasta el final.</li><li>Responde <a href="#responder">aquí en la página</a> con el nombre del culpable y <b>la pista que te lo dijo</b>. Vale solo tu <b>primera</b> respuesta. Si comentas el nombre en YouTube, tu comentario queda escondido hasta la revelación para que nadie lo copie.</li>
+<li>Con el próximo video se revela la respuesta: los 3 primeros que acertaron salen aquí y en el video.</li></ol>
+<p class="ojo">Ojo: cada misterio tiene una pista falsa. Piensa bien antes de responder.</p>
+<h3>Ranking y premios</h3><p>Cada acierto suma 1 en el ranking. Con 3, 6, 10 y más aciertos subes de nivel y ganas premios (pestaña Ranking). Quien explica mejor la pista clave gana la insignia <b>Mejor pista</b>.</p>
+<h3>Manda tu acertijo</h3><p>¿Tienes un misterio bueno? El mejor del mes sale en un video con tu apodo.</p><a class="btn2" href="https://docs.google.com/forms/d/e/1FAIpQLSffSSVDyshO46CzCuGgD3RQ2VDDG0DnNKA9L7zQ-1mu7lnfSQ/viewform" target="_blank" rel="noopener">Mandar mi acertijo</a></div></dialog>
+<script>(()=>{const T=[...document.querySelectorAll('.tab')],P=[...document.querySelectorAll('.panel')],D=document.getElementById('ayuda');
+const ir=(id,arriba)=>{if(!P.some(p=>p.id===id))id='jugar';T.forEach(t=>t.setAttribute('aria-selected',t.dataset.p===id));P.forEach(p=>p.hidden=p.id!==id);if(arriba)scrollTo(0,0)};
+const hash=()=>{const x=decodeURIComponent(location.hash.slice(1)),el=x&&document.getElementById(x),p=el&&el.closest('.panel');if(D&&D.open)D.close();
+ir(p?p.id:x,!el||el.matches('.panel'));if(el&&!el.matches('.panel'))el.scrollIntoView({block:'start'})};
+T.forEach(t=>t.onclick=()=>{history.replaceState(null,'','#'+t.dataset.p);ir(t.dataset.p,1)});
+addEventListener('hashchange',hash);hash();
+document.addEventListener('click',e=>{const t=e.target;
+if(t.closest('[data-ayuda]')&&D){D.showModal?D.showModal():D.setAttribute('open','');return}
+if(t.closest('.cerrar')||t===D||t.closest('dialog a[href^="#"]')){D&&D.close&&D.close();if(!t.closest('a'))return}
+const g=t.closest('[data-ir]');if(g){history.replaceState(null,'','#'+g.dataset.ir);ir(g.dataset.ir,1);return}
+const s=t.closest('.compartir');if(s){const x=s.dataset.t,u='https://littlezuru.github.io/?de=compartir';
+if(navigator.share)navigator.share({title:'Salón de Detectives',text:x,url:u}).catch(()=>{});else open('https://wa.me/?text='+encodeURIComponent(x+' '+u),'_blank','noopener')}});
+const PX=null,HD="19:00";const meta=()=>{if(PX)return Date.parse(PX);if(!HD)return 0;const[h,m]=HD.split(':').map(Number),n=Date.now(),l=new Date(n-18e6);
+let t=Date.UTC(l.getUTCFullYear(),l.getUTCMonth(),l.getUTCDate(),h+5,m||0);if(t<=n)t+=864e5;return t};
+const reloj=()=>document.querySelectorAll('.reloj').forEach(el=>{const s=Math.floor((meta()-Date.now())/1e3);if(!(s>0)){el.hidden=true;return}
+const z=n=>String(n).padStart(2,'0'),d=Math.floor(s/86400);el.hidden=false;el.querySelector('b').textContent=(d?d+' d ':'')+z(Math.floor(s%86400/3600))+':'+z(Math.floor(s%3600/60))+':'+z(s%60)});
+if(PX||HD){reloj();setInterval(reloj,1000)}
+const RK=[["", 2], ["", 2], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1], ["", 1]];
+window.ZL=r=>{const L=document.querySelector('#responder .listo');if(!L)return;const Q=L.querySelector('.puesto'),ap=String(r.apodo||'').toLowerCase(),i=RK.findIndex(x=>x[0]&&x[0]===ap),a=i<0?0:RK[i][1],b=a+1,
+o=RK.filter((x,j)=>j!==i).map(x=>x[1]).sort((x,y)=>y-x),m1=1+o.filter(x=>x>b).length,m2=1+o.filter(x=>x>=b).length,f=o.length>2?Math.max(o[2]+1-b,0):0,s=n=>n==1?'':'s';
+let h=i<0?'':'Hoy vas en el puesto <b>'+(i+1)+'</b> con '+a+' acierto'+s(a)+'. ';
+h+=m1==m2?'Si aciertas, '+(i<0?'entras al ranking en el':'subes al')+' puesto <b>'+m1+'</b>.':'Si aciertas, '+(i<0?'entras al ranking':'quedas')+' entre los puestos <b>'+m1+'</b> y <b>'+m2+'</b> (en el empate va primero quien más veces salió 1.º).';
+h+=f?' Para asegurar el podio te falta'+(f==1?'':'n')+' '+f+' acierto'+s(f)+' más.':' ¡Quedarías en el podio!';Q.innerHTML=h;Q.hidden=false;if(PX||HD)reloj()};
+})();</script>
+<script>(()=>{const S=document.getElementById('responder');if(!S)return;
+const U="https://zuru-corazones.corazones.workers.dev",v=S.dataset.v,F=S.querySelector('form'),L=S.querySelector('.listo'),M=F.querySelector('.msg'),B=F.querySelector('.env'),A=F.apodo,P=F.porque,C=S.querySelector('.cuenta');
+const K='resp-'+v,yo=JSON.parse(localStorage['zuru-detective']||'{}');if(yo.apodo)A.value=yo.apodo;
+const op=l=>{const x=F.querySelector('input[value="'+l+'"]');return x?x.parentNode.querySelector('span').textContent:l};
+const okA=()=>/^[\p{L}\p{N}]{2,20}$/u.test(A.value.trim().replace(/^@+/,''));
+const listo=r=>{F.hidden=true;L.hidden=false;L.querySelector('.ap').textContent=r.apodo;L.querySelector('.tu').textContent=op(r.letra);if(r.porque){const q=L.querySelector('.tum');q.hidden=false;q.querySelector('q').textContent=r.porque};window.ZL&&ZL(r)};
+const cerrar=t=>{F.querySelectorAll('input,button,textarea').forEach(x=>x.disabled=true);B.dataset.k=1;B.textContent='Respuestas cerradas para ti';M.textContent=t};
+if(localStorage[K]){listo(JSON.parse(localStorage[K]));return}
+fetch(U+'/responder?v='+v).then(r=>r.json()).then(d=>{if(!d.abierto)cerrar('Este misterio ya cerró. Responde el próximo.')}).catch(()=>{});
+F.onchange=()=>{const l=F.letra.value,n=P.value.trim().length;C.textContent=P.value.length;if(!B.dataset.k){const a=okA();B.disabled=!l||n<15||!a;B.textContent=!l?'Elige al culpable':n<15?'Escribe la pista que te lo dijo':!a?'Escribe tu apodo':'Enviar: '+op(l)}};F.oninput=F.onchange;
+const T={cerrado:'Este misterio ya cerró. Responde el próximo.',letra:'Elige al culpable.',apodo:'El apodo va de 2 a 20 letras o números, sin espacios ni @.',feo:'Ese apodo no se puede usar. Elige otro.',
+tope:'Desde esta conexión ya llegaron muchas respuestas a este misterio. Inténtalo desde otra conexión.',minuto:'Llegaron muchas respuestas seguidas desde esta conexión. Espera un minuto e inténtalo otra vez.',repetido:'Ese apodo ya respondió este misterio. Vale solo la primera respuesta.',ocupado:'Ese apodo ya es de otro detective. Elige otro.',porque:'Escribe la pista que te lo dijo (mínimo 15 letras).',enlace:'La pista no puede llevar enlaces.',largo:'La pista va hasta 280 letras.'};
+F.onsubmit=ev=>{ev.preventDefault();M.textContent='';const ap=A.value.trim().replace(/^@+/,''),l=F.letra.value;
+if(!okA()){M.textContent=T.apodo;A.focus();return}if(!l){M.textContent=T.letra;return}const pq=P.value.replace(/\s+/g,' ').trim();if(pq.length<15){M.textContent=T.porque;P.focus();return}
+B.disabled=true;B.dataset.k=1;B.textContent='Enviando…';
+const tok=yo.apodo&&yo.apodo.toLowerCase()===ap.toLowerCase()?yo.tok:'';
+fetch(U+'/responder',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({v,apodo:ap,letra:l,tok,porque:pq})}).then(r=>r.json()).then(d=>{
+if(d.ok){localStorage['zuru-detective']=JSON.stringify({apodo:d.apodo,tok:d.tok});const r={apodo:d.apodo,letra:l,porque:pq};localStorage[K]=JSON.stringify(r);listo(r);L.querySelector('.ok').focus?.();return}
+if(['cerrado','tope','repetido'].includes(d.motivo))cerrar(T[d.motivo]);else{delete B.dataset.k;M.textContent=T[d.motivo]||'No se pudo enviar. Inténtalo otra vez.';B.disabled=false;F.onchange()}
+}).catch(()=>{delete B.dataset.k;B.disabled=false;F.onchange();M.textContent='No se pudo enviar. Revisa tu internet e inténtalo otra vez.'})};})();</script>
+<script>const U="https://zuru-corazones.corazones.workers.dev/";
+document.querySelectorAll('.cor').forEach(b=>{const v=b.dataset.v,k='cor-'+v;if(localStorage[k])b.classList.add('si');
+fetch(U+'?v='+v).then(r=>r.json()).then(d=>b.querySelector('span').textContent=d.n||0).catch(()=>{});
+b.onclick=()=>{if(localStorage[k])return;localStorage[k]=1;b.classList.add('si');
+fetch(U+'?v='+v,{method:'POST'}).then(r=>r.json()).then(d=>b.querySelector('span').textContent=d.n).catch(()=>{})}});</script>
+<script>(()=>{try{const d=new Date(Date.now()-18e6).toISOString().slice(0,10),o=(new URLSearchParams(location.search).get('de')||'').replace(/[^\w-]/g,'').slice(0,20),p=!localStorage['vis-'+d],n=!localStorage['zuru-visitante'];localStorage['vis-'+d]=1;localStorage['zuru-visitante']=1;fetch("https://zuru-corazones.corazones.workers.dev"+'/visita',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({o,p:p?1:0,n:n?1:0}),keepalive:true}).then(r=>r.json()).then(d=>{const e=document.querySelector('.vis');if(!e||!d||!d.total)return;e.textContent=d.hoy+' hoy';e.title=d.hoy+(d.hoy==1?' detective entró':' detectives entraron')+' hoy · '+d.total+' en total';e.hidden=false}).catch(()=>{})}catch(e){}})();</script>
+</body></html>
